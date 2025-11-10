@@ -3,8 +3,8 @@
 <!-- <div align="center">
   <a href="https://github.com/Ramprasad4121/NFT-market-place">
     <img src="docs/images/nft-banner.png" alt="NFT Marketplace Banner" width="600" height="300"> <!-- Add your banner image here -->
-  </a>
-</div> -->
+  <!-- </a>
+</div> --> 
 
 <div align="center">
   Decentralized NFT Marketplace with Raffle & VRF
